@@ -1,4 +1,4 @@
-# brick-kiln-embeddings
+# Brick-kiln-embeddings
 
 Data and code for the paper "Foundation Models for Brick Kiln Detection"
 by T. H. Butt, M. Ahmad, H. M. Abubakar, U. Nazir, and S. Khalid.
