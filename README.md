@@ -16,7 +16,14 @@ India, Bangladesh, Pakistan, and Afghanistan).
 | AlphaEarth (2024) | 64 | patch-center pixel |
 
 ## Contents
-- `data/`: embeddings or download links
+Available now:
+- `data/`: test-set embeddings with coordinates and class labels, for the
+  official split and the 25 km spatially blocked split. Files over 100 MB
+  are split into parts (`*_partNofM.xlsx`); stack the parts in order to
+  rebuild the full table.
+- `Paper_Visualizations/`: figures from the paper
+
+To be released after the paper is accepted:
 - `splits/`: official and 25 km spatially blocked splits
 - `scripts/`: extraction, training, and evaluation
 - `weights/`: trained models or download links
